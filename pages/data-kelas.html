@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#101a35">
+  <title>Data Kelas — EduGlass SIAKAD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css"><script src="../assets/js/app.js" defer></script>
+</head>
+<body data-directory-table="directoryTable" data-directory-label="kelas">
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div><div class="app-shell">
+    <aside class="sidebar" id="sidebar"><a class="brand" href="../index.html"><span class="brand-mark">E</span><span><strong>eduglass</strong><small>ACADEMIC PORTAL</small></span></a><div class="school-chip"><span class="school-avatar">S</span><span><strong>SMA Negeri 8</strong><small>Tahun Ajaran 2024/2025</small></span><span class="chevron">⌄</span></div><p class="nav-label">MENU UTAMA</p><nav class="main-nav" aria-label="Navigasi utama"></nav><p class="nav-label nav-label-spaced">PREFERENSI</p><nav class="main-nav" aria-label="Preferensi"><a class="nav-link" href="#" data-toast="Pengaturan belum tersedia di demo."><span class="nav-icon">⚙</span>Pengaturan</a><a class="nav-link" href="#" data-toast="Hubungi administrator sekolah untuk bantuan."><span class="nav-icon">ⓘ</span>Pusat Bantuan</a></nav><div class="sidebar-bottom"><div class="help-card"><span class="help-orb">✦</span><strong>Butuh bantuan?</strong><p>Tim kami siap membantu aktivitas akademikmu.</p><a href="#" data-toast="Pusat bantuan demo dibuka.">Kunjungi pusat bantuan <span>↗</span></a></div><button class="profile-mini" type="button" data-toast="Profil administrator demo."><span class="avatar avatar-admin">AR</span><span><strong>Aditya Rahman</strong><small>Administrator</small></span><span class="more">···</span></button></div></aside>
+    <main class="main-area"><header class="topbar"><button class="icon-button mobile-menu" id="menuToggle" aria-label="Buka navigasi">☰</button><div class="breadcrumb">Halaman <span>/</span> <strong>Data Kelas</strong></div><div class="top-actions"><span class="date-label">TAHUN AJARAN 2024/2025</span><button class="icon-button notification-button" aria-label="Notifikasi" data-toast="Tidak ada notifikasi baru.">♧<i></i></button><span class="avatar avatar-admin top-avatar">AR</span></div></header>
+      <div class="page-content"><section class="welcome-row"><div><p class="eyebrow">DATA MASTER</p><h1>Data Kelas</h1><p class="muted">Informasi rombongan belajar dan wali kelas SMA Negeri 8.</p></div></section>
+        <section class="glass-card table-card"><div class="table-toolbar"><div><h2>Daftar Kelas <span class="result-count" id="directoryResultCount">6 kelas</span></h2><p class="muted">Data kelas berikut merupakan data contoh.</p></div><div class="table-actions"><label class="search-box"><span>⌕</span><input id="directorySearch" type="search" placeholder="Cari kelas atau wali kelas..." aria-label="Cari kelas atau wali kelas"></label><select class="select-button" aria-label="Filter tingkat" data-filter-key="grade"><option value="">Semua Tingkat</option><option>X</option><option>XI</option><option>XII</option></select></div></div>
+          <div class="table-scroll"><table class="data-table"><thead><tr><th>KODE</th><th>NAMA KELAS</th><th>TINGKAT</th><th>WALI KELAS</th><th>JUMLAH SISWA</th><th>RUANG</th></tr></thead><tbody id="directoryTable">
+            <tr data-grade="X"><td>KLS-X-01</td><td>X IPA 1</td><td>X</td><td>Nur Wulandari</td><td>32</td><td>203</td></tr>
+            <tr data-grade="X"><td>KLS-X-02</td><td>X IPA 2</td><td>X</td><td>Siti Rahmawati</td><td>34</td><td>204</td></tr>
+            <tr data-grade="XI"><td>KLS-XI-01</td><td>XI IPA 1</td><td>XI</td><td>Rina Anggraini</td><td>35</td><td>201</td></tr>
+            <tr data-grade="XI"><td>KLS-XI-02</td><td>XI IPS 2</td><td>XI</td><td>Dewi Sari</td><td>33</td><td>108</td></tr>
+            <tr data-grade="XII"><td>KLS-XII-01</td><td>XII IPA 1</td><td>XII</td><td>Nur Wulandari</td><td>36</td><td>204</td></tr>
+            <tr data-grade="XII"><td>KLS-XII-02</td><td>XII IPS 1</td><td>XII</td><td>Agus Setiawan</td><td>34</td><td>105</td></tr>
+          </tbody></table><div class="empty-state hidden" id="directoryEmptyState"><span>⌕</span><strong>Kelas tidak ditemukan</strong><p>Coba ubah kata kunci atau filter.</p></div></div></section>
+        <footer class="footer"><span>© 2024 EduGlass SIAKAD</span><span>Dirancang untuk pendidikan yang lebih baik <span class="heart">♥</span></span></footer>
+      </div>
+    </main>
+  </div><div class="toast-region" id="toastRegion" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101a35">
+  <title>Data Guru — EduGlass SIAKAD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="../index.html"><span class="brand-mark">E</span><span><strong>eduglass</strong><small>ACADEMIC PORTAL</small></span></a>
+      <div class="school-chip"><span class="school-avatar">S</span><span><strong>SMA Negeri 8</strong><small>Tahun Ajaran 2024/2025</small></span><span class="chevron">⌄</span></div>
+      <p class="nav-label">MENU UTAMA</p>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a class="nav-link" href="../index.html"><span class="nav-icon">◫</span>Dashboard</a>
+        <a class="nav-link" href="data-siswa.html"><span class="nav-icon">♙</span>Data Siswa</a>
+        <a class="nav-link active" href="data-guru.html"><span class="nav-icon">♟</span>Data Guru</a>
+        <a class="nav-link" href="jadwal-kelas.html"><span class="nav-icon">▦</span>Jadwal Kelas</a>
+      </nav>
+      <p class="nav-label nav-label-spaced">PREFERENSI</p>
+      <nav class="main-nav" aria-label="Preferensi">
+        <a class="nav-link" href="#" data-toast="Pengaturan belum tersedia di demo."><span class="nav-icon">⚙</span>Pengaturan</a>
+        <a class="nav-link" href="#" data-toast="Hubungi administrator sekolah untuk bantuan."><span class="nav-icon">ⓘ</span>Pusat Bantuan</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><span class="help-orb">✦</span><strong>Butuh bantuan?</strong><p>Tim kami siap membantu aktivitas akademikmu.</p><a href="#" data-toast="Pusat bantuan demo dibuka.">Kunjungi pusat bantuan <span>↗</span></a></div><button class="profile-mini" type="button" data-toast="Profil administrator demo."><span class="avatar avatar-admin">AR</span><span><strong>Aditya Rahman</strong><small>Administrator</small></span><span class="more">···</span></button></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menuToggle" aria-label="Buka navigasi">☰</button>
+        <div class="breadcrumb">Halaman <span>/</span> <strong>Data Guru</strong></div>
+        <div class="top-actions"><span class="date-label">TAHUN AJARAN 2024/2025</span><button class="icon-button notification-button" aria-label="Notifikasi" data-toast="Tidak ada notifikasi baru.">♧<i></i></button><span class="avatar avatar-admin top-avatar">AR</span></div>
+      </header>
+      <div class="page-content">
+        <section class="welcome-row"><div><p class="eyebrow">DATA MASTER</p><h1>Data Guru</h1><p class="muted">Direktori tenaga pendidik SMA Negeri 8.</p></div></section>
+        <section class="stats-grid mini-stats">
+          <article class="glass-card stat-card mini-stat"><div class="stat-top"><span class="stat-icon purple-icon">♟</span><span class="trend positive">Contoh</span></div><p>Data Guru Ditampilkan</p><div class="stat-value">8</div></article>
+          <article class="glass-card stat-card mini-stat"><div class="stat-top"><span class="stat-icon blue-icon">▦</span><span class="trend neutral">Tahun ajaran ini</span></div><p>Mata Pelajaran</p><div class="stat-value">8</div></article>
+          <article class="glass-card stat-card mini-stat"><div class="stat-top"><span class="stat-icon green-icon">✓</span><span class="trend positive">Aktif</span></div><p>Status Data Contoh</p><div class="stat-value">100%</div></article>
+        </section>
+        <section class="glass-card table-card">
+          <div class="table-toolbar"><div><h2>Daftar Guru <span class="result-count" id="teacherResultCount">8 guru</span></h2><p class="muted">Nama dan penugasan berikut merupakan data contoh.</p></div><div class="table-actions"><label class="search-box"><span>⌕</span><input type="search" id="teacherSearch" placeholder="Cari nama, NIP, atau mapel..." aria-label="Cari nama, NIP, atau mata pelajaran"></label></div></div>
+          <div class="table-scroll"><table class="data-table"><thead><tr><th>NIP</th><th>NAMA GURU</th><th>MATA PELAJARAN</th><th>PENUGASAN</th><th>STATUS</th></tr></thead><tbody id="teachersTable">
+            <tr><td>197805102005011001</td><td>Nur Wulandari, S.Pd.</td><td>Matematika</td><td>Wali Kelas XII IPA 1</td><td><span class="status-pill">Aktif</span></td></tr>
+            <tr><td>198203152008012004</td><td>Dewi Sari, S.Pd.</td><td>Bahasa Indonesia</td><td>Wali Kelas XI IPS 2</td><td><span class="status-pill">Aktif</span></td></tr>
+            <tr><td>198011202006041002</td><td>Andi Pratama, M.Pd.</td><td>Fisika</td><td>Wali Kelas X IPA 3</td><td><span class="status-pill">Aktif</span></td></tr>
+            <tr><td>197912072007012003</td><td>Rina Anggraini, S.Pd.</td><td>Sejarah</td><td>Wali Kelas XI IPA 1</td><td><span class="status-pill">Aktif</span></td></tr>
+            <tr><td>198506182010012006</td><td>Budi Santoso, S.Pd.</td><td>Kimia</td><td>Guru Mata Pelajaran</td><td><span class="status-pill">Aktif</span></td></tr>
+            <tr><td>198409252009022005</td><td>Siti Rahmawati, S.Pd.</td><td>Biologi</td><td>Guru Mata Pelajaran</td><td><span class="status-pill">Aktif</span></td></tr>
+            <tr><td>197707142000121001</td><td>Agus Setiawan, M.Pd.</td><td>Bahasa Inggris</td><td>Wali Kelas XII IPS 1</td><td><span class="status-pill">Aktif</span></td></tr>
+            <tr><td>198610032011012008</td><td>Maya Lestari, S.Pd.</td><td>Ekonomi</td><td>Wali Kelas X IPS 1</td><td><span class="status-pill">Aktif</span></td></tr>
+          </tbody></table><div class="empty-state hidden" id="teacherEmptyState"><span>⌕</span><strong>Guru tidak ditemukan</strong><p>Coba kata kunci pencarian lain.</p></div></div>
+        </section>
+        <footer class="footer"><span>© 2024 EduGlass SIAKAD</span><span>Dirancang untuk pendidikan yang lebih baik <span class="heart">♥</span></span></footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+</body>
+</html>

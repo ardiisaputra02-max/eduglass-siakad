@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101a35">
+  <meta name="description" content="Login demo EduGlass SIAKAD.">
+  <title>Login — EduGlass SIAKAD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/login.css">
+  <script src="../assets/js/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main class="login-screen">
+    <section class="login-panel" aria-labelledby="loginTitle">
+      <a class="login-brand" href="../index.html"><span class="brand-mark">E</span><span><strong>eduglass</strong><small>ACADEMIC PORTAL</small></span></a>
+      <h1 id="loginTitle">Selamat datang</h1>
+      <p class="login-intro">Isi formulir untuk melanjutkan ke dashboard demo.</p>
+      <form id="loginForm">
+        <div class="login-field">
+          <label for="loginEmail">Email</label>
+          <input id="loginEmail" name="email" type="email" placeholder="nama@sekolah.sch.id" autocomplete="username" required>
+        </div>
+        <div class="login-field">
+          <label for="loginPassword">Kata sandi</label>
+          <input id="loginPassword" name="password" type="password" placeholder="Masukkan kata sandi" autocomplete="current-password" required>
+        </div>
+        <button class="button button-primary" type="submit">Masuk</button>
+      </form>
+      <div class="login-notice">
+        <strong>Akun demo</strong><br>
+        Admin: <code>admin@eduglass.sch.id</code> / <code>EduGlass2026!</code><br>
+        Siswa: <code>siswa@eduglass.sch.id</code> / <code>Siswa2026!</code><br>
+        Guru: <code>guru@eduglass.sch.id</code> / <code>Guru2026!</code>
+      </div>
+      <p class="login-notice">Akun ini hanya untuk demo lokal. Autentikasi dan pembatasan akses belum memakai server; jangan gunakan kata sandi ini pada layanan lain.</p>
+      <a class="login-back" href="../index.html">← Kembali ke dashboard</a>
+    </section>
+  </main>
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+</body>
+</html>

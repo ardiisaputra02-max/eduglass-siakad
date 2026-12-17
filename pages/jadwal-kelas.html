@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101a35">
+  <title>Jadwal Kelas — EduGlass SIAKAD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="../index.html"><span class="brand-mark">E</span><span><strong>eduglass</strong><small>ACADEMIC PORTAL</small></span></a>
+      <div class="school-chip"><span class="school-avatar">S</span><span><strong>SMA Negeri 8</strong><small>Tahun Ajaran 2024/2025</small></span><span class="chevron">⌄</span></div>
+      <p class="nav-label">MENU UTAMA</p>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a class="nav-link" href="../index.html"><span class="nav-icon">◫</span>Dashboard</a>
+        <a class="nav-link" href="data-siswa.html"><span class="nav-icon">♙</span>Data Siswa</a>
+        <a class="nav-link" href="data-guru.html"><span class="nav-icon">♟</span>Data Guru</a>
+        <a class="nav-link active" href="jadwal-kelas.html"><span class="nav-icon">▦</span>Jadwal Kelas</a>
+      </nav>
+      <p class="nav-label nav-label-spaced">PREFERENSI</p>
+      <nav class="main-nav" aria-label="Preferensi">
+        <a class="nav-link" href="#" data-toast="Pengaturan belum tersedia di demo."><span class="nav-icon">⚙</span>Pengaturan</a>
+        <a class="nav-link" href="#" data-toast="Hubungi administrator sekolah untuk bantuan."><span class="nav-icon">ⓘ</span>Pusat Bantuan</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><span class="help-orb">✦</span><strong>Butuh bantuan?</strong><p>Tim kami siap membantu aktivitas akademikmu.</p><a href="#" data-toast="Pusat bantuan demo dibuka.">Kunjungi pusat bantuan <span>↗</span></a></div><button class="profile-mini" type="button" data-toast="Profil administrator demo."><span class="avatar avatar-admin">AR</span><span><strong>Aditya Rahman</strong><small>Administrator</small></span><span class="more">···</span></button></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menuToggle" aria-label="Buka navigasi">☰</button>
+        <div class="breadcrumb">Halaman <span>/</span> <strong>Jadwal Kelas</strong></div>
+        <div class="top-actions"><span class="date-label">TAHUN AJARAN 2024/2025</span><button class="icon-button notification-button" aria-label="Notifikasi" data-toast="Tidak ada notifikasi baru.">♧<i></i></button><span class="avatar avatar-admin top-avatar">AR</span></div>
+      </header>
+      <div class="page-content">
+        <section class="welcome-row"><div><p class="eyebrow">AKADEMIK</p><h1>Jadwal Kelas</h1><p class="muted">Lihat jadwal pelajaran berdasarkan kelas dan hari.</p></div></section>
+        <section class="stats-grid mini-stats">
+          <article class="glass-card stat-card mini-stat"><div class="stat-top"><span class="stat-icon purple-icon">▦</span><span class="trend positive">Contoh</span></div><p>Jadwal Ditampilkan</p><div class="stat-value">12</div></article>
+          <article class="glass-card stat-card mini-stat"><div class="stat-top"><span class="stat-icon blue-icon">◷</span><span class="trend neutral">Senin–Jumat</span></div><p>Hari Belajar</p><div class="stat-value">5</div></article>
+          <article class="glass-card stat-card mini-stat"><div class="stat-top"><span class="stat-icon green-icon">♙</span><span class="trend neutral">Contoh kelas</span></div><p>Kelas Ditampilkan</p><div class="stat-value">6</div></article>
+        </section>
+        <section class="glass-card table-card">
+          <div class="table-toolbar"><div><h2>Jadwal Pelajaran <span class="result-count" id="scheduleResultCount">12 jadwal</span></h2><p class="muted">Jadwal berikut merupakan data contoh tahun ajaran 2024/2025.</p></div><div class="table-actions"><select id="scheduleClassFilter" class="select-button" aria-label="Filter kelas"><option value="">Semua Kelas</option><option>X IPA 1</option><option>X IPA 2</option><option>XI IPA 1</option><option>XI IPS 2</option><option>XII IPA 1</option><option>XII IPS 1</option></select><select id="scheduleDayFilter" class="select-button" aria-label="Filter hari"><option value="">Semua Hari</option><option>Senin</option><option>Selasa</option><option>Rabu</option><option>Kamis</option><option>Jumat</option></select></div></div>
+          <div class="table-scroll"><table class="data-table"><thead><tr><th>HARI</th><th>WAKTU</th><th>KELAS</th><th>MATA PELAJARAN</th><th>GURU</th><th>RUANG</th></tr></thead><tbody id="scheduleTable">
+            <tr data-day="Senin" data-class="XII IPA 1"><td>Senin</td><td>07:30–08:15</td><td>XII IPA 1</td><td>Matematika</td><td>Nur Wulandari</td><td>204</td></tr>
+            <tr data-day="Senin" data-class="XI IPS 2"><td>Senin</td><td>08:30–09:15</td><td>XI IPS 2</td><td>Bahasa Indonesia</td><td>Dewi Sari</td><td>108</td></tr>
+            <tr data-day="Senin" data-class="X IPA 2"><td>Senin</td><td>10:00–10:45</td><td>X IPA 2</td><td>Biologi</td><td>Siti Rahmawati</td><td>Lab. Biologi</td></tr>
+            <tr data-day="Selasa" data-class="X IPA 1"><td>Selasa</td><td>07:30–08:15</td><td>X IPA 1</td><td>Fisika</td><td>Andi Pratama</td><td>Lab. Fisika</td></tr>
+            <tr data-day="Selasa" data-class="XI IPA 1"><td>Selasa</td><td>08:30–09:15</td><td>XI IPA 1</td><td>Sejarah</td><td>Rina Anggraini</td><td>201</td></tr>
+            <tr data-day="Selasa" data-class="XII IPS 1"><td>Selasa</td><td>10:00–10:45</td><td>XII IPS 1</td><td>Ekonomi</td><td>Maya Lestari</td><td>105</td></tr>
+            <tr data-day="Rabu" data-class="XII IPA 1"><td>Rabu</td><td>07:30–08:15</td><td>XII IPA 1</td><td>Kimia</td><td>Budi Santoso</td><td>Lab. Kimia</td></tr>
+            <tr data-day="Rabu" data-class="XI IPS 2"><td>Rabu</td><td>08:30–09:15</td><td>XI IPS 2</td><td>Bahasa Inggris</td><td>Agus Setiawan</td><td>107</td></tr>
+            <tr data-day="Rabu" data-class="X IPA 2"><td>Rabu</td><td>10:00–10:45</td><td>X IPA 2</td><td>Matematika</td><td>Nur Wulandari</td><td>203</td></tr>
+            <tr data-day="Kamis" data-class="XI IPA 1"><td>Kamis</td><td>07:30–08:15</td><td>XI IPA 1</td><td>Fisika</td><td>Andi Pratama</td><td>Lab. Fisika</td></tr>
+            <tr data-day="Kamis" data-class="XII IPS 1"><td>Kamis</td><td>08:30–09:15</td><td>XII IPS 1</td><td>Sejarah</td><td>Rina Anggraini</td><td>201</td></tr>
+            <tr data-day="Jumat" data-class="X IPA 1"><td>Jumat</td><td>07:30–08:15</td><td>X IPA 1</td><td>Bahasa Indonesia</td><td>Dewi Sari</td><td>109</td></tr>
+          </tbody></table><div class="empty-state hidden" id="scheduleEmptyState"><span>⌕</span><strong>Jadwal tidak ditemukan</strong><p>Coba pilih kelas atau hari yang lain.</p></div></div>
+        </section>
+        <footer class="footer"><span>© 2024 EduGlass SIAKAD</span><span>Dirancang untuk pendidikan yang lebih baik <span class="heart">♥</span></span></footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+</body>
+</html>

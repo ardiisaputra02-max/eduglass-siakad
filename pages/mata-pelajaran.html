@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#101a35">
+  <title>Mata Pelajaran — EduGlass SIAKAD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css"><script src="../assets/js/app.js" defer></script>
+</head>
+<body data-directory-table="directoryTable" data-directory-label="mata pelajaran">
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div><div class="app-shell">
+    <aside class="sidebar" id="sidebar"><a class="brand" href="../index.html"><span class="brand-mark">E</span><span><strong>eduglass</strong><small>ACADEMIC PORTAL</small></span></a><div class="school-chip"><span class="school-avatar">S</span><span><strong>SMA Negeri 8</strong><small>Tahun Ajaran 2024/2025</small></span><span class="chevron">⌄</span></div><p class="nav-label">MENU UTAMA</p><nav class="main-nav" aria-label="Navigasi utama"></nav><p class="nav-label nav-label-spaced">PREFERENSI</p><nav class="main-nav" aria-label="Preferensi"><a class="nav-link" href="#" data-toast="Pengaturan belum tersedia di demo."><span class="nav-icon">⚙</span>Pengaturan</a><a class="nav-link" href="#" data-toast="Hubungi administrator sekolah untuk bantuan."><span class="nav-icon">ⓘ</span>Pusat Bantuan</a></nav><div class="sidebar-bottom"><div class="help-card"><span class="help-orb">✦</span><strong>Butuh bantuan?</strong><p>Tim kami siap membantu aktivitas akademikmu.</p><a href="#" data-toast="Pusat bantuan demo dibuka.">Kunjungi pusat bantuan <span>↗</span></a></div><button class="profile-mini" type="button" data-toast="Profil administrator demo."><span class="avatar avatar-admin">AR</span><span><strong>Aditya Rahman</strong><small>Administrator</small></span><span class="more">···</span></button></div></aside>
+    <main class="main-area"><header class="topbar"><button class="icon-button mobile-menu" id="menuToggle" aria-label="Buka navigasi">☰</button><div class="breadcrumb">Halaman <span>/</span> <strong>Mata Pelajaran</strong></div><div class="top-actions"><span class="date-label">TAHUN AJARAN 2024/2025</span><button class="icon-button notification-button" aria-label="Notifikasi" data-toast="Tidak ada notifikasi baru.">♧<i></i></button><span class="avatar avatar-admin top-avatar">AR</span></div></header>
+      <div class="page-content"><section class="welcome-row"><div><p class="eyebrow">KURIKULUM</p><h1>Mata Pelajaran</h1><p class="muted">Daftar mata pelajaran dan guru pengampu.</p></div></section>
+        <section class="glass-card table-card"><div class="table-toolbar"><div><h2>Daftar Mata Pelajaran <span class="result-count" id="directoryResultCount">8 mata pelajaran</span></h2><p class="muted">Data berikut merupakan contoh kurikulum sekolah.</p></div><div class="table-actions"><label class="search-box"><span>⌕</span><input id="directorySearch" type="search" placeholder="Cari mata pelajaran atau guru..." aria-label="Cari mata pelajaran atau guru"></label><select class="select-button" aria-label="Filter kelompok mata pelajaran" data-filter-key="group"><option value="">Semua Kelompok</option><option>Umum</option><option>Peminatan IPA</option><option>Peminatan IPS</option></select></div></div>
+          <div class="table-scroll"><table class="data-table"><thead><tr><th>KODE</th><th>MATA PELAJARAN</th><th>KELOMPOK</th><th>GURU PENGAMPU</th><th>JAM / MINGGU</th></tr></thead><tbody id="directoryTable">
+            <tr data-group="Umum"><td>MP-001</td><td>Bahasa Indonesia</td><td>Umum</td><td>Dewi Sari</td><td>4</td></tr>
+            <tr data-group="Umum"><td>MP-002</td><td>Bahasa Inggris</td><td>Umum</td><td>Agus Setiawan</td><td>4</td></tr>
+            <tr data-group="Umum"><td>MP-003</td><td>Matematika</td><td>Umum</td><td>Nur Wulandari</td><td>4</td></tr>
+            <tr data-group="Umum"><td>MP-004</td><td>Sejarah</td><td>Umum</td><td>Rina Anggraini</td><td>3</td></tr>
+            <tr data-group="Peminatan IPA"><td>MP-005</td><td>Fisika</td><td>Peminatan IPA</td><td>Andi Pratama</td><td>4</td></tr>
+            <tr data-group="Peminatan IPA"><td>MP-006</td><td>Kimia</td><td>Peminatan IPA</td><td>Budi Santoso</td><td>4</td></tr>
+            <tr data-group="Peminatan IPA"><td>MP-007</td><td>Biologi</td><td>Peminatan IPA</td><td>Siti Rahmawati</td><td>4</td></tr>
+            <tr data-group="Peminatan IPS"><td>MP-008</td><td>Ekonomi</td><td>Peminatan IPS</td><td>Maya Lestari</td><td>4</td></tr>
+          </tbody></table><div class="empty-state hidden" id="directoryEmptyState"><span>⌕</span><strong>Mata pelajaran tidak ditemukan</strong><p>Coba ubah kata kunci atau filter.</p></div></div></section>
+        <footer class="footer"><span>© 2024 EduGlass SIAKAD</span><span>Dirancang untuk pendidikan yang lebih baik <span class="heart">♥</span></span></footer>
+      </div>
+    </main>
+  </div><div class="toast-region" id="toastRegion" aria-live="polite"></div>
+</body>
+</html>
